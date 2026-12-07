@@ -33,24 +33,33 @@ Since the signal in Optical Fiber is transmitted in the form of light (different
 ---
 
 ## PROCEDURE
+## PROCEDURE – GOOGLE COLAB
 
-1. Connect the power supply with proper polarity to the kit link-B and switch it on.  
-2. Keep all Switch Faults in **OFF** position.  
-3. Set switch **SW8 → TX position**.  
-4. Set switch **SW9 → TX1 position**.  
-5. Set Jumper **JP5 → +12V position**.  
-6. Short Jumpers **JP6, JP9, JP10**.  
-7. Set Jumper **JP8 → sine position**.  
-8. Keep Intensity control pot **P2 → minimum position**.  
-9. Feed ~2Vpp sinusoidal signal of 1 KHz from function generator to **IN post of Analog Buffer**.  
+1\. Open Google Colab and create a new notebook for the experimental verification of propagation and bending losses in plastic optical fiber.
 
-10. Connect **OUT of Analog Buffer → TX IN of Transmitter**.  
-11. Loosen cap of **SFH756V (660nm)**, insert 1m fiber, then tighten.  
-12. Connect other end of fiber to **SFH350V (Photo Transistor Detector)** carefully.  
-13. Observe detected signal at **ANALOG OUT** on oscilloscope. Adjust **P2** so signal amplitude = 2Vpp.  
+2\. Import the required Python libraries, namely NumPy, Pandas, Matplotlib, and Math, for numerical calculations, data tabulation, and graph plotting.
 
-14. Measure peak value at ANALOG OUT = **V1**.  
-15. Replace 1m fiber with 3m fiber (no other changes). Measure peak value = **V2**.  
+3\. Enter the measured output voltage values for 1-meter and 3-meter fiber lengths at a wavelength of 660 nm.
+
+4\. Calculate the propagation attenuation for the 660 nm wavelength using the entered voltage readings and fiber lengths.
+
+5\. Convert the calculated attenuation into decibels per kilometer and display the propagation loss.
+
+6\. Repeat the same procedure for the 950 nm wavelength using the corresponding measured voltage readings.
+
+7\. Create a tabular representation of the propagation loss values for both wavelengths and plot a graph to compare their attenuation characteristics.
+
+8\. Enter the received signal voltage readings corresponding to different fiber loop diameters for the bending loss experiment.
+
+9\. Arrange the loop diameter and received signal voltage readings in a table using the Pandas library.
+
+10\. Calculate the relative bending loss for each loop diameter and display the calculated values along with the corresponding voltage readings.
+
+11\. Plot a graph of received signal amplitude versus loop diameter, with loop diameter on the X-axis and received signal amplitude on the Y-axis.
+
+12\. Plot a graph of bending loss versus loop diameter and observe the variation in bending loss as the loop diameter decreases.
+
+13\. Compare the propagation losses at both wavelengths, analyze the bending loss characteristics, and save the Google Colab notebook containing the Python code, observation tables, calculated results, and graphs for the laboratory record.
 
 **Formula:**  
 <img width="758" height="50" alt="image" src="https://github.com/user-attachments/assets/3ec6183f-3031-4862-bb34-9f59c7e29fa3" />
@@ -95,16 +104,15 @@ This \(a\) is for **950nm wavelength**.
 ## TABULATION
 
 ### Propagation Loss
-| Fiber Length | Input Amplitude (V) | Output Amplitude (V) |
-|--------------|----------------------|-----------------------|
-|              |                      |                       |
+<img width="1599" height="786" alt="WhatsApp Image 2026-10-22 at 2 24 22 PM" src="https://github.com/user-attachments/assets/f3de9dc8-15af-4b49-8da8-975a126f4d9f" />
 
 ### Bending Loss
-| Bending Diameter | Input Amplitude (V) | Output Amplitude (V) |
-|------------------|----------------------|-----------------------|
-|                  |                      |                       |
+<img width="1600" height="1204" alt="2O" src="https://github.com/user-attachments/assets/96083a35-1b6d-4ac6-adc7-69bbd4acf2ab" />
 
 ---
+## OUTPUT
+<img width="742" height="448" alt="image" src="https://github.com/user-attachments/assets/c3a51483-4150-4065-9d9f-c97a44a6c999" />
+<img width="1042" height="646" alt="image" src="https://github.com/user-attachments/assets/ea5083ec-9f19-4826-8ef9-efcf1e81b514" />
 
 ## RESULT
 - Propagation loss and bending losses for **660nm** and **950nm** wavelengths were measured.  
